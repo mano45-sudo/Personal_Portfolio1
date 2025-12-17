@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About M. Mano Karthik</title>
+</head>
+
+<body style="margin:0; padding:0; background-color:#6b6652; font-family:Arial, Helvetica, sans-serif; color:#e6e6e6;">
+
+    <div style="width:900px; margin:30px 0 30px 40px;">
+
+        <h1 style="color:#9ecbff; font-size:44px; margin-bottom:10px;">
+            About M. Mano Karthik
+        </h1>
+
+        <p style="font-size:16px; margin-top:0;">
+            My name is Mano Karthik and I am a <b>curious</b>, <b>sleep-deprived</b>, and <b>code-loving</b> 2nd year B.Tech student.
+        </p>
+
+        <hr style="border:1px solid #888; margin:20px 0;">
+
+        <h2 style="color:#9ecbff; font-size:22px;">
+            My Classes This Semester
+        </h2>
+
+        <ul style="font-size:15px;">
+            <li>Data Structures and Algorithms</li>
+            <li>Operating Systems</li>
+            <li>Computer Networks</li>
+            <li>Probability and Statistics</li>
+            <li>Environmental Science</li>
+        </ul>
+
+        <h2 style="color:#9ecbff; font-size:22px;">
+            My Favorite Movies
+        </h2>
+
+        <p style="font-size:14px;">
+            <i>(I mostly watch movies during semester breaks or random late nights)</i>
+        </p>
+
+        <ol style="font-size:15px;">
+            <li>3 Idiots <span style="color:red;">(IMDB)</span></li>
+            <li>Interstellar <span style="color:red;">(IMDB)</span></li>
+            <li>The Dark Knight <span style="color:red;">(IMDB)</span></li>
+        </ol>
+
+        <h2 style="color:#9ecbff; font-size:22px;">
+            My Moods
+        </h2>
+
+        <div style="display:flex; gap:80px; align-items:flex-start;">
+
+            <!-- LEFT MOOD -->
+            <div>
+                <p>Left Mood:</p>
+
+                <select style="width:180px; padding:5px;">
+                    <option>Happy</option>
+                    <option>Motivated</option>
+                    <option>Relaxed</option>
+                    <option>Excited</option>
+                </select>
+
+                <br><br>
+
+                <input type="file" accept="image/*"
+                       onchange="previewImage(event, 'leftImg')">
+
+                <br><br>
+
+                <img id="leftImg"
+                     style="width:180px; display:none; border:2px solid #444;">
+            </div>
+
+            <!-- RIGHT MOOD -->
+            <div>
+                <p>Right Mood:</p>
+
+                <select style="width:180px; padding:5px;">
+                    <option>Sad</option>
+                    <option>Tired</option>
+                    <option>Stressed</option>
+                    <option>Bored</option>
+                </select>
+
+                <br><br>
+
+                <input type="file" accept="image/*"
+                       onchange="previewImage(event, 'rightImg')">
+
+                <br><br>
+
+                <img id="rightImg"
+                     style="width:180px; display:none; border:2px solid #444;">
+            </div>
+
+        </div>
+
+        <h2 style="color:#9ecbff; font-size:22px; margin-top:30px;">
+            Fun Facts About Me
+        </h2>
+
+        <ul style="font-size:15px;">
+            <li>I am a <b>day scholar</b> and spend more time commuting than sleeping.</li>
+            <li>Most of my assignments are completed the night before submission.</li>
+        </ul>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function previewImage(event, imageId) {
+            var img = document.getElementById(imageId);
+            img.src = URL.createObjectURL(event.target.files[0]);
+            img.style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
